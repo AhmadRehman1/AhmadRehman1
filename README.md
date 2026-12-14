@@ -11,7 +11,7 @@ BSc Economics student at the University of Exeter, interested in markets, valuat
 ### Apps
 
 - **[Ahmad's Trackr](https://ahmadstrackr.me)** - a free tracker of UK spring weeks, insight days and internships, with daily-updated listings and deadline emails
-- **[FPL Quant](https://github.com/AhmadRehman1/FPL-Analyser)** - Fantasy Premier League decision tool: Dixon-Coles team strength, expected points and a risk-aware squad optimiser
+- **[FPL Quant](https://github.com/AhmadRehman1/FPL-Analyser)** ([live app](https://ahmadrehman1.github.io/FPL-Analyser/)) - Fantasy Premier League decision tool: Dixon-Coles team strength, expected points and a risk-aware squad optimiser
 - **[Edexcel Economics Examiner AI](https://github.com/AhmadRehman1/edexcel-examiner-ai)** - marks A-Level Economics essays against the 9EC0 mark scheme
 - **[Typing & Latency Tester](https://github.com/AhmadRehman1/Typing-Test-Latency-Page)** - browser typing speed and reaction-time test
 
