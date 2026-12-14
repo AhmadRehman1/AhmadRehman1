@@ -6,7 +6,7 @@ BSc Economics student at the University of Exeter, interested in markets, valuat
 
 - **[Pairs Trading Research](https://github.com/AhmadRehman1/pairs-trading-backtest)** - three out-of-sample studies of cointegration pairs trading across S&P 500 stocks and ETFs, including two pre-registered studies, placebo tests and factor adjustment. Short answer: nothing survives realistic costs.
 - **[Costco Valuation](https://github.com/AhmadRehman1/Costco-DCF-Comps-Valuation)** - three-stage DCF, reverse DCF, Monte Carlo and comps for Costco, built on point-in-time SEC EDGAR data. Asks what the market price implies about growth and duration.
-- **[Post-Earnings Drift Event Study](https://github.com/AhmadRehman1/PEAT-Event-Study)** - tests whether large-cap US stocks keep drifting after earnings beats and misses (2021-2026). They don't.
+- **[Post-Earnings Drift Event Study](https://github.com/AhmadRehman1/PEAD-Event-Study)** - tests whether large-cap US stocks keep drifting after earnings beats and misses (2021-2026). They don't.
 
 ### Apps
 
